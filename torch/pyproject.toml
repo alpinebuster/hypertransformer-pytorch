@@ -79,7 +79,7 @@ torch = [
 # `poetry install --with llm`
 [tool.poetry.group.llm.dependencies]
 safetensors = "^0.7.0"
-transformers = "^4.57.3"
+transformers = ">=4.57.3,<6.0.0"
 
 [build-system]
 requires = ["poetry-core"]
